@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Marshall - Âm Thanh Vượt Trội</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800">
+    <header id="main-header" class="sticky top-0 z-50 glassmorphism shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center transition-all duration-300">
+            <a href="#" class="flex items-center">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Marshall_logo.svg/2560px-Marshall_logo.svg.png" alt="Marshall Logo" class="h-10">
+            </a>
+            <nav class="hidden md:block">
+                <ul class="flex space-x-8">
+                    <li><a href="#home" class="text-lg font-semibold text-gray-700 hover:text-orange-500 transition-colors duration-300">Trang chủ</a></li>
+                    <li><a href="#features" class="text-lg font-semibold text-gray-700 hover:text-orange-500 transition-colors duration-300">Tính năng</a></li>
+                    <li><a href="#gallery" class="text-lg font-semibold text-gray-700 hover:text-orange-500 transition-colors duration-300">Thư viện ảnh</a></li>
+                    <li><a href="#contact" class="text-lg font-semibold text-gray-700 hover:text-orange-500 transition-colors duration-300">Liên hệ</a></li>
+                </ul>
+            </nav>
+            <button class="md:hidden p-2 rounded-lg text-gray-700 hover:bg-gray-200 focus:outline-none focus:ring-2 focus:ring-orange-500 transition-all duration-300">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="relative text-center text-white min-h-screen flex items-center justify-center p-4">
+            <div class="absolute inset-0 bg-black opacity-50"></div>
+            <img src="https://soundway.vn/wp-content/uploads/2024/12/loa-marshall-background1.webp" alt="Hình ảnh nền sản phẩm Marshall" class="absolute inset-0 w-full h-full object-cover -z-10">
+            <div class="relative z-10 p-4">
+                <h1 class="text-4xl md:text-6xl font-extrabold leading-tight mb-4 animate-fadeInDown">Âm Thanh Vượt Trội - Tự Do Tuyệt Đối</h1>
+                <p class="text-lg md:text-2xl mb-8 max-w-2xl mx-auto opacity-90 animate-fadeInDown" style="animation-delay: 0.2s;">
+                    Trải nghiệm chất lượng âm thanh đỉnh cao và thiết kế tinh tế từ Marshall.
+                </p>
+                <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8 mt-8 animate-fadeInDown" style="animation-delay: 0.4s;">
+                    <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-023.png" alt="Sản phẩm tai nghe Marshall" class="h-48 md:h-64 object-contain rounded-lg shadow-lg">
+                    <a href="#buy" class="px-8 py-4 bg-orange-500 text-white text-xl font-bold rounded-full shadow-lg hover:bg-orange-600 transition-all duration-300 transform hover:scale-105">
+                        Mua Ngay
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="container mx-auto px-4 py-16">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-gray-900 mb-12">Những Tính Năng Nổi Bật</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12 text-center">
+                <div class="bg-white p-8 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 feature-item">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">THỜI LƯỢNG CHƠI 17 GIỜ XUYÊN SUỐT</h3>
+                    <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-016-scaled.jpg" alt="Thời lượng pin 17 giờ" class="w-full h-48 object-cover rounded-lg mb-4">
+                    <p class="text-gray-600 leading-relaxed">
+                        Với hơn 17 giờ phát nhạc di động, Marshall Willen II được thiết kế để giữ cho âm nhạc luôn vang lên, bất kể bạn đi đâu trong ngày. Chỉ cần một lần sạc đầy đủ để cung cấp năng lượng cho cả ngày của bạn.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 feature-item">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">CHỐNG BỤI CHỐNG NƯỚC IP 67</h3>
+                    <div class="flex flex-col sm:flex-row justify-center space-x-0 sm:space-x-4 mb-4">
+                        <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-012-700x525.jpg" alt="Chống nước" class="w-full sm:w-1/2 h-48 object-cover rounded-lg mb-4 sm:mb-0">
+                        <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-013.jpg" alt="Chống bụi" class="w-full sm:w-1/2 h-48 object-cover rounded-lg">
+                    </div>
+                    <p class="text-gray-600 leading-relaxed">
+                        Marshall Willen II được thiết kế để chịu đựng mọi điều kiện thời tiết với xếp hạng IP67 chống bụi và chống nước, đảm bảo âm nhạc của bạn không bao giờ bị gián đoạn.
+                    </p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg transition-all duration-300 transform hover:scale-105 feature-item">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">DÂY ĐAI LINH HOẠT</h3>
+                    <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-020.png" alt="Dây đai linh hoạt" class="w-full h-48 object-contain rounded-lg mb-4">
+                    <p class="text-gray-600 leading-relaxed">
+                        Với dây đai cao su linh hoạt, Marshall Willen II có thể thích ứng với bất kỳ tình huống nào. Bạn có thể đứng nó lên, đặt nằm, gắn nó vào một vật thể, hoặc để nó treo tự do.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="container mx-auto px-4 py-16">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-center text-gray-900 mb-12">Thư Viện Ảnh</h2>
+            <div class="flex justify-center mb-8">
+                <img id="main-gallery-image" src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-06.jpg" alt="Ảnh sản phẩm lớn" class="w-full md:w-3/4 lg:w-1/2 h-96 object-cover rounded-lg shadow-xl">
+            </div>
+            <div id="thumbnail-gallery" class="grid grid-cols-4 gap-4">
+                <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-06.jpg" alt="Thumbnail 1" class="w-full h-24 object-cover rounded-lg shadow-lg cursor-pointer transition-all duration-300 hover:scale-105 border-2 border-transparent hover:border-orange-500">
+                <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-04-scaled.jpg" alt="Thumbnail 2" class="w-full h-24 object-cover rounded-lg shadow-lg cursor-pointer transition-all duration-300 hover:scale-105 border-2 border-transparent hover:border-orange-500">
+                <img src="https://soundway.vn/wp-content/uploads/2024/08/marshal-willen-2-025-700x700.png" alt="Thumbnail 3" class="w-full h-24 object-cover rounded-lg shadow-lg cursor-pointer transition-all duration-300 hover:scale-105 border-2 border-transparent hover:border-orange-500">
+                <img src="https://images.ctfassets.net/javen7msabdh/6UgBXbzpb0TiMWWY1YLn6j/65984b2f77a2482845aa2c089ecef948/1_1_homepage_midnight_blue.jpg?w=1200&fm=avif&q=100" alt="Thumbnail 4" class="w-full h-24 object-cover rounded-lg shadow-lg cursor-pointer transition-all duration-300 hover:scale-105 border-2 border-transparent hover:border-orange-500">
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="bg-white text-gray-800 py-12">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-center md:text-left">
+            <p class="mb-4 md:mb-0">© 2024 Marshall Headphones. All rights reserved.</p>
+            <div class="flex space-x-6">
+                <a href="https://www.facebook.com/marshallamps/" target="_blank" rel="noopener noreferrer" class="transition-all duration-300 hover:opacity-75">
+                    <img src="https://images.ctfassets.net/javen7msabdh/2uX9iMQ4ywNc002JyEnp17/042841beb41cae1ec1a9ec810f25bfbe/facebook.png" alt="Facebook" class="h-8 w-8">
+                </a>
+                <a href="https://www.instagram.com/marshallamps/" target="_blank" rel="noopener noreferrer" class="transition-all duration-300 hover:opacity-75">
+                    <img src="https://images.ctfassets.net/javen7msabdh/4XhG161ifmNocLFwS0K5cG/830a359b809e1e7a72c9b564593421fc/instagram.png" alt="Instagram" class="h-8 w-8">
+                </a>
+                <a href="https://x.com/marshallamps" target="_blank" rel="noopener noreferrer" class="transition-all duration-300 hover:opacity-75">
+                    <img src="https://images.ctfassets.net/javen7msabdh/4Tz8mGx31rYbIw4g5Oyy7V/85f880340ba4988203f6f101b8e13124/Frame_805861.png" alt="X (Twitter)" class="h-8 w-8">
+                </a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
